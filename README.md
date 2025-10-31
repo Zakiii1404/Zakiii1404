@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Hi, I'm Phạm Hoàng Gia Bảo
+🎯 Data Engineer Intern | Passionate about Big Data & Cloud Technologies
 
-<!--
-**Zakiii1404/Zakiii1404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Tech Stack
+Python | SQL | Airflow | Docker | Spark | No_SQL
 
-Here are some ideas to get you started:
+### 📊 Featured Projects
+- [Weather Data Pipeline (Airflow)](https://github.com/Zakiii1404/weather-pipeline-airflow)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Contact
+📧 phamhoanggiabao1609@gmail.com  
+💼 [LinkedIn](https://linkedin.com/in/giabao1609)
+
