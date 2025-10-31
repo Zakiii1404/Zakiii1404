@@ -9,5 +9,5 @@ Python | SQL | Airflow | Docker | Spark | No_SQL
 
 ### 📫 Contact
 📧 phamhoanggiabao1609@gmail.com  
-💼 [LinkedIn](https://linkedin.com/in/giabao1609)
+
 
