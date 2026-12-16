@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
+<title id="title">The Engineer's Workshop</title>
+<desc id="desc">A dark industrial steampunk workshop banner with brass gears, copper pipes, pressure gauges and engineering blueprints.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111719"/><stop offset=".55" stop-color="#202729"/><stop offset="1" stop-color="#111516"/></linearGradient>
+  <linearGradient id="brass" x2="1" y2="1"><stop stop-color="#E0C18A"/><stop offset=".42" stop-color="#A87543"/><stop offset="1" stop-color="#60452F"/></linearGradient>
+  <linearGradient id="copper" x2="1" y2="0"><stop stop-color="#E2A36D"/><stop offset=".5" stop-color="#96542F"/><stop offset="1" stop-color="#4D3027"/></linearGradient>
+  <radialGradient id="lamp"><stop stop-color="#F6D49A" stop-opacity=".26"/><stop offset="1" stop-color="#F6D49A" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8E9A91" stroke-opacity=".09" stroke-width="1"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+  <g id="gear">
+    <circle r="112" fill="#202729" stroke="url(#brass)" stroke-width="12"/>
+    <circle r="88" fill="none" stroke="#B98A54" stroke-width="7" stroke-dasharray="5 10"/>
+    <circle r="61" fill="none" stroke="url(#brass)" stroke-width="16"/>
+    <circle r="27" fill="#111719" stroke="#D1AE77" stroke-width="8"/>
+    <g fill="url(#brass)" stroke="#5D452F" stroke-width="2">
+      <rect x="-13" y="-143" width="26" height="37" rx="4"/><rect x="-13" y="106" width="26" height="37" rx="4"/>
+      <rect x="-143" y="-13" width="37" height="26" rx="4"/><rect x="106" y="-13" width="37" height="26" rx="4"/>
+      <rect x="-13" y="-143" width="26" height="37" rx="4" transform="rotate(45)"/><rect x="-13" y="-143" width="26" height="37" rx="4" transform="rotate(90)"/>
+      <rect x="-13" y="-143" width="26" height="37" rx="4" transform="rotate(135)"/><rect x="-13" y="-143" width="26" height="37" rx="4" transform="rotate(225)"/>
+    </g>
+    <g stroke="#C99B63" stroke-width="9" stroke-linecap="round"><path d="M0 -61V-28M0 28V61M-61 0H-28M28 0H61" /><path d="M-43 -43L-20 -20M20 20L43 43M43 -43L20 -20M-20 20L-43 43"/></g>
+  </g>
+</defs>
+<rect width="1600" height="480" fill="url(#bg)"/>
+<rect width="1600" height="480" fill="url(#grid)"/>
+<ellipse cx="1260" cy="210" rx="470" ry="360" fill="url(#lamp)"/>
+<path d="M0 390H1600M0 410H1600" stroke="#9A7049" stroke-opacity=".35" stroke-width="3"/>
+<path d="M0 0H1600V24H0Z" fill="#090D0E" opacity=".8"/>
+<path d="M0 456H1600V480H0Z" fill="#090D0E" opacity=".8"/>
+<!-- workshop pipes -->
+<g fill="none" stroke="url(#copper)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M980 -20V75Q980 100 1005 100H1125Q1150 100 1150 125V165"/>
+ <path d="M1480 -15V55Q1480 82 1507 82H1570"/>
+ <path d="M1050 480V430Q1050 405 1075 405H1195"/>
+</g>
+<g fill="#263033" stroke="#BD8757" stroke-width="5"><circle cx="980" cy="100" r="16"/><circle cx="1150" cy="165" r="16"/><circle cx="1507" cy="82" r="16"/></g>
+<!-- blueprints -->
+<g opacity=".55" fill="none" stroke="#8CA5A0" stroke-width="2">
+ <path d="M650 80h210v135H650zM675 105h160M675 125h90M705 155a45 45 0 1 0 90 0a45 45 0 1 0 -90 0"/>
+ <path d="M690 80v-20M820 215v20M650 150h-22M860 150h22"/>
+ <path d="M1020 280h130v78h-130zM1035 295h100M1035 315h55M1035 335h75"/>
+</g>
+<!-- large gear train -->
+<g transform="translate(1300 245) scale(1.18)"><use href="#gear"/></g>
+<g transform="translate(1075 365) scale(.48)"><use href="#gear"/></g>
+<g transform="translate(1510 65) scale(.42)"><use href="#gear"/></g>
+<!-- pressure gauge -->
+<g transform="translate(1110 125)">
+ <circle r="52" fill="#111719" stroke="url(#brass)" stroke-width="9"/>
+ <circle r="39" fill="#D8C39A" stroke="#67482D" stroke-width="4"/>
+ <path d="M0 0L22 -22" stroke="#8A3528" stroke-width="5" stroke-linecap="round"/>
+ <circle r="6" fill="#4B3427"/>
+ <path d="M-28 -23L-34 -29M0 -35V-43M28 -23L34 -29" stroke="#60452F" stroke-width="3"/>
+</g>
+<!-- tiny rivets -->
+<g fill="#D1B17B"><circle cx="36" cy="36" r="5"/><circle cx="1564" cy="36" r="5"/><circle cx="36" cy="444" r="5"/><circle cx="1564" cy="444" r="5"/></g>
+<!-- title plate -->
+<rect x="76" y="105" width="650" height="270" rx="8" fill="#101719" fill-opacity=".82" stroke="#A87543" stroke-width="2"/>
+<path d="M96 125H706M96 355H706" stroke="#C5A46D" stroke-opacity=".55" stroke-width="2"/>
+<text x="112" y="175" fill="#C5A46D" font-family="Georgia,serif" font-size="18" letter-spacing="5">ENGINEERING ARCHIVES  /  VOL. 01</text>
+<text x="108" y="245" fill="#E5D5B8" font-family="Georgia,serif" font-size="55" font-weight="bold" letter-spacing="1">THE ENGINEER'S</text>
+<text x="108" y="307" fill="#E5D5B8" font-family="Georgia,serif" font-size="55" font-weight="bold" letter-spacing="1">WORKSHOP</text>
+<text x="112" y="342" fill="#B98A54" font-family="monospace" font-size="17" letter-spacing="3">SOFTWARE  •  DATA  •  EMBEDDED SYSTEMS</text>
+</svg>
