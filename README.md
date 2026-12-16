@@ -74,11 +74,11 @@ An end-to-end weather data pipeline built to practice data ingestion, transforma
 
 [↗ Inspect the project](https://github.com/Zakiii1404/airflow-weather-etl)
 
-### 02. Student Support Chatbot
+### 02. Student Support — Multi-Agent Assistant
 
-A Python-based student-support / admission assistant project. The repository contains a modular backend and supporting agent, service, database and test components.
+A university admission-support application built around a FastAPI service, WebSocket message streaming and Google ADK agent orchestration.
 
-**Repository technologies:** Python · FastAPI · Google ADK · Docker
+**Materials:** Python · FastAPI · WebSocket · Google ADK · Docker
 
 [↗ Inspect the project](https://github.com/Zakiii1404/Student-Support-Chatbot)
 
